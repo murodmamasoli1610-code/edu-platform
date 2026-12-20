@@ -1,0 +1,6 @@
+{
+  "name": "EDU PLATFORM",
+  "description": "Zamonaviy kasblar, texnologiyalar va raqamli bilimlarni o‘rgatuvchi professional ta’lim platformasi: Robototexnika, Sun’iy intellekt, Dasturlash, Web-dasturlash va Kompyuter savodxonligi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

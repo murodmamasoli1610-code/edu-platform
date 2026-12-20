@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EDU PLATFORM — Zamonaviy Texnologiyalar va Ta’lim</title>
+    <meta
+      name="description"
+      content="Zamonaviy kasblar, texnologiyalar va raqamli bilimlarni o‘rgatuvchi professional ta’lim platformasi: Robototexnika, Sun’iy intellekt, Dasturlash, Web-dasturlash va Kompyuter savodxonligi."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="EDU PLATFORM" />
+    <meta property="og:title" content="EDU PLATFORM — Zamonaviy Texnologiyalar va Ta’lim" />
+    <meta
+      property="og:description"
+      content="Zamonaviy kasblar, texnologiyalar va raqamli bilimlarni o‘rgatuvchi professional ta’lim platformasi: Robototexnika, Sun’iy intellekt, Dasturlash, Web-dasturlash va Kompyuter savodxonligi."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="EDU PLATFORM — Zamonaviy Texnologiyalar va Ta’lim" />
+    <meta
+      name="twitter:description"
+      content="Kelajagingizni bilim bilan yarating. Amaliy kurslar orqali zamonaviy kasblarni o‘rganing."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('edu-platform-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (stored === 'dark' || (!stored && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "EducationalOrganization",
+        "name": "EDU PLATFORM",
+        "description": "Zamonaviy kasblar, texnologiyalar va raqamli bilimlarni o‘rgatuvchi professional ta’lim platformasi.",
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "O‘quv kurslari",
+          "itemListElement": [
+            { "@type": "Course", "name": "Robototexnika" },
+            { "@type": "Course", "name": "Sun’iy intellekt" },
+            { "@type": "Course", "name": "Dasturlash" },
+            { "@type": "Course", "name": "Web-dasturlash" },
+            { "@type": "Course", "name": "Kompyuter savodxonligi" }
+          ]
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased dark:bg-[#070D1A] dark:text-slate-100">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
